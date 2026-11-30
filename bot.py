@@ -4,6 +4,7 @@ Base monolitica inicial: Aiogram 3, SQLite e Mercado Pago PIX.
 Configurar variaveis de ambiente antes de executar.
 """
 import os, asyncio, logging, sqlite3, json, secrets, time
+import config  # carrega as configuracoes antes de ler os.getenv
 from datetime import datetime, timedelta
 from decimal import Decimal, InvalidOperation
 from typing import Optional
